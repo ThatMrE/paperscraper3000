@@ -1,0 +1,12 @@
+{
+  "name": "retrofuturewave-paperscraper3000",
+  "version": "1.0.0",
+  "description": "Weekly bioRxiv paper digest with AI relevance scoring",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
