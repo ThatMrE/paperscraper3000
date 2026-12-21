@@ -1,0 +1,26 @@
+# Dependencies (reinstall with npm install)
+node_modules/
+
+# Netlify CLI state, function bundles, and local cache
+.netlify/
+
+# Secrets and local environment
+.env*
+
+# OS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Build outputs and caches
+dist/
+build/
+out/
+.cache/
+coverage/
+*.log
+npm-debug.log*
